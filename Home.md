@@ -9,7 +9,9 @@
 Stuck of copy/paste through network into JDownloader ? start download ? PimpMyJDownloader is here to simply send a link (from chrome) to a JDownloader instance running outside your pc. In only one click your download will start automatically and warns you when the download is completed. You can watch progression from chrome directly.
 
 Pros:
+
   No MyJdownloader account.
+
   Can turnoff immediately my computer (Download running on remote server)
 
 _All starts with an overview:_
