@@ -77,13 +77,15 @@ Just change the **jarPath** to yours.
   "jarPath" : "<path_to_JDownloader_Extensions>/PimpMyJDownloader-1.0.jar"
 }
 ```
-### 3. In JDownloader/update/versioninfo/JD directory, open extensions.installed.json and add/complete this
+### 3. In JDownloader/update/versioninfo/JD directory, create/open extensions.installed.json and add/complete this
 
 ```json
 ["pimpmyjdownloader"]
 ```
 
-### 4. Restart JDownloader and go to parameters, you should see the monkey.
+### 4. Copy (from this repository) [monkey.png](https://github.com/coxifred/PimpMyJDownloader/blob/master/images_resources4wiki/monkey.png?raw=true) into JDownloader/themes/standard/org/jdownloader/images
+
+### 5. Restart JDownloader and go to parameters, you should see the monkey.
 
 ## **Installation in Chrome**
 
