@@ -51,6 +51,7 @@ http://<ip>:<port>/admin?logs=json  For retrieving Json logs.
 ## **Installation in JDownloader**
 
 ### 0. Requisites, considering JDownloader2 is installed (I use build June 2019).This extension has been built with java8.
+And sorry, headless is not supported, need a MyJDownloader account :(.
 
 ### 1. Copy jar ([PimpMyJDownloader.jar](https://github.com/coxifred/PimpMyJDownloader/raw/master/release/PimpMyJDownloader-1.0.jar)) or compile project yourself and put it into JDownloader extension directory.
 
