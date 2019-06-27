@@ -16,7 +16,6 @@ _All starts with an overview:_
 
 ## **Features**
 
-_Here are the indispensable features i have implemented:_
 
 ### 1. Jetty instance embedded in PimpMyJDownloader Extension. Tunable port and ip for binding.
 
