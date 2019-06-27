@@ -40,7 +40,7 @@ _Here are the indispensable features i have implemented:_
 
 ### 6. Simple Api, to push links, retrieve states/logs.
 
-http://<ip>:<port>/admin?link=<url>  For pushing a new link to download
+http://<ip>:<port>/admin?link=your_url  For pushing a new link to download
 
 http://<ip>:<port>/admin?state=json  For retrieving Json status of all downloads.
 
@@ -48,7 +48,9 @@ http://<ip>:<port>/admin?logs=json  For retrieving Json logs.
 
 ## **Installation in JDownloader**
 
-### 1. Copy jar (PimpMyJDownloader.jar) or compile project yourself and put it into JDownloader extension directory.
+### 0. Requisites, considering JDownloader2 is installed (I use build June 2019).This extension has been built with java8.
+
+### 1. Copy jar ([PimpMyJDownloader.jar](https://github.com/coxifred/PimpMyJDownloader/raw/master/release/PimpMyJDownloader-1.0.jar)) or compile project yourself and put it into JDownloader extension directory.
 
 ### 2. In JDownloader/tmp/extensioncache directory, open extensionInfos.json and add this at the end (be careful Json array)
 
