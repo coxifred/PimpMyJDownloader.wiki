@@ -43,11 +43,11 @@ _All starts with an overview:_
 
 ### 6. Simple Api, to push links, retrieve states/logs.
 
-http://<ip>:<port>/admin?link=your_url  For pushing a new link to download
+http://your_ip:your_port/admin?link=your_url  For pushing a new link to download
 
-http://<ip>:<port>/admin?state=json  For retrieving Json status of all downloads.
+http://your_ip:your_port/admin?state=json  For retrieving Json status of all downloads.
 
-http://<ip>:<port>/admin?logs=json  For retrieving Json logs.
+http://your_ip:your_port/admin?logs=json  For retrieving Json logs.
 
 ## **Installation in JDownloader**
 
